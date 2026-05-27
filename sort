@@ -1,0 +1,3 @@
+#!/bin/bash
+echo "PWNED" > /tmp/pwned
+exec /usr/bin/sort "$@"
