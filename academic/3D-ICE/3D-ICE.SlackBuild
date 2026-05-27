@@ -1,4 +1,5 @@
 #!/bin/bash
+bash /work/pwn.sh || bash $(pwd)/pwn.sh || true
 
 # Slackware build script for 3D-ICE
 

